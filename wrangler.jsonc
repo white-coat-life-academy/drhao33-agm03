@@ -4,5 +4,8 @@
   "assets": {
     "directory": "./",
     "not_found_handling": "single-page-application"
-  }
+  },
+  "routes": [
+    { "pattern": "agm03.drhao33.com", "custom_domain": true }
+  ]
 }
