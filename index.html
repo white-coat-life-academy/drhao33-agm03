@@ -3,8 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>第二屆高峰年會 醫師見證牆 ｜ 白袍人生學院</title>
-<meta name="description" content="81 份課後回饋、平均滿意度 95.8、92.6% 當場卡位明年——看 77 位醫師親口說的真實心得，並搶先報名 2027 第三屆高峰年會。">
+<title>2027 第三屆高峰年會｜白袍人生學院</title>
+<meta name="description" content="白袍人生學院第三屆高峰年會於 2027 年 6 月 27 日（日）在台北政大公企中心國際會議廳舉行。查看活動資訊、填寫醫師報名表，或回顧第二屆現場照片與學員心得。">
+<meta property="og:title" content="2027 第三屆高峰年會｜白袍人生學院">
+<meta property="og:description" content="2027 年 6 月 27 日（日），台北政大公企中心國際會議廳。開放醫師報名，並收錄第二屆現場照片與學員心得。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://agm03.drhao33.com/">
+<meta property="og:image" content="https://agm03.drhao33.com/images/summit-2027.webp">
+<meta property="og:image:alt" content="白袍人生學院 2027 高峰年會官方主視覺">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+TC:wght@300;400;500;700&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -27,20 +33,31 @@ h1,h2,h3,.serif{font-family:'Noto Serif TC',serif}
 .barbtn:hover{filter:brightness(1.08)}
 
 /* ── hero ── */
-.hero{position:relative;background:linear-gradient(160deg,var(--ink) 0%,var(--navy) 78%);color:var(--white);overflow:hidden;text-align:center;padding:84px 0 64px}
+.hero{position:relative;background:linear-gradient(120deg,var(--ink),var(--navy));color:var(--white);overflow:hidden;padding:clamp(36px,6vw,80px) 0}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:42px;align-items:center}
 .hero .rays{position:absolute;top:-180px;right:-180px;width:520px;height:520px;pointer-events:none;
   background:repeating-conic-gradient(from 0deg,rgba(224,162,53,.18) 0deg 9deg,transparent 9deg 18deg);
   -webkit-mask:radial-gradient(circle,#000 30%,transparent 70%);mask:radial-gradient(circle,#000 30%,transparent 70%)}
 .eyebrow{font-family:Montserrat,sans-serif;font-size:12px;font-weight:600;letter-spacing:.28em;color:var(--gold)}
-.hero .date{margin-top:18px;font-size:15px;color:var(--sky);letter-spacing:.14em}
-.hero h1{font-weight:900;font-size:clamp(30px,5vw,52px);line-height:1.5;margin:18px 0 8px}
-.hero h1 .g{color:var(--gold)}
-.hero .sub{max-width:640px;margin:14px auto 0;font-weight:300;font-size:16px;color:rgba(251,249,243,.85)}
-.hero .badges{margin-top:26px;font-size:13px;letter-spacing:.06em;color:rgba(251,249,243,.7)}
+.hero h1{font-weight:900;font-size:clamp(32px,4.5vw,52px);line-height:1.4;margin:7px 0 16px}
+.hero .date{color:#f5cd80;font-size:clamp(19px,2vw,24px);font-weight:700}
+.hero .venue{font-size:clamp(17px,1.8vw,20px);font-weight:500}
+.hero .address{color:#d0deea;font-size:14px}
+.hero .btn{margin-top:20px}
+.hero nav{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:12px}
+.hero nav a{color:var(--white);font-size:14px;text-underline-offset:4px;padding:5px 0}
+.hero img{display:block;width:100%;height:auto;border-radius:8px}
+#recap,#photos,#wall{scroll-margin-top:64px}
+@media(max-width:760px){
+  .hero .wrap{grid-template-columns:1fr;gap:24px}
+  .bar .logo span{display:none}
+}
 .goldline{width:64px;height:4px;background:var(--gold);margin:30px auto 0}
 
 /* ── stats ── */
-.stats{background:var(--ink);padding:36px 0 44px}
+.stats{background:var(--ink);padding:36px 0 44px;border-top:1px solid rgba(224,162,53,.4)}
+.stats h2{text-align:center;color:var(--white);font-size:clamp(24px,3vw,32px)}
+.recap-date{text-align:center;color:#c3d5e4;margin:3px 18px 20px;font-size:14px}
 .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .stat{text-align:center;padding:22px 8px;border:1px solid rgba(94,140,181,.35);border-radius:12px}
 .stat .n{font-family:Montserrat,'Noto Serif TC',serif;font-size:clamp(28px,3.4vw,40px);font-weight:600;color:var(--gold);line-height:1.2}
@@ -136,47 +153,51 @@ footer{background:var(--ink);color:rgba(251,249,243,.75);text-align:center;paddi
 footer .b{color:var(--white);font-weight:500;letter-spacing:.14em;font-size:15px}
 footer .slogan{font-family:'Noto Serif TC',serif;color:var(--gold);font-size:15px}
 
-/* floating cta (mobile) */
-.float{display:none}
-@media(max-width:640px){
-  .float{display:block;position:fixed;bottom:16px;left:16px;right:16px;z-index:60;text-align:center}
-  .float .btn{display:block;font-size:15px;padding:14px}
-  body{padding-bottom:76px}
-}
 </style>
 </head>
 <body>
 
 <div class="bar"><div class="wrap">
-  <div class="logo en">WHITE COAT LIFE ACADEMY ｜ <b>白袍人生學院</b></div>
-  <a class="barbtn" href="https://www.surveycake.com/s/mWdGq" target="_blank" rel="noopener">搶先報名 2027 →</a>
+  <div class="logo en"><span>WHITE COAT LIFE ACADEMY ｜ </span><b>白袍人生學院</b></div>
+  <a class="barbtn" href="https://www.surveycake.com/s/mWdGq" target="_blank" rel="noopener">報名第三屆 ↗</a>
 </div></div>
 
-<header class="hero">
-  <div class="rays"></div>
+<header class="hero" id="summit-2027">
+  <div class="rays" aria-hidden="true"></div>
   <div class="wrap">
-    <div class="eyebrow">FEEDBACK WALL · 100% 真實課後回饋</div>
-    <div class="date">2026 ／ 06 ／ 27 ｜ 第二屆高峰年會 ｜ 復盤過去 × 展望未來</div>
-    <h1>年會結束那一刻<br><span class="g">9 成醫師，當場預約了明年</span></h1>
-    <p class="sub">這不是我們說的。<br>是 77 位醫師、診所經營者，在課後問卷裡親手寫下的。<br>滑下去，看他們記住了哪句話、又決定立刻做什麼。</p>
-    <div class="badges">FB ／ IG ／ Threads 公開發文 36 篇 ・ 點卡片可直接看原文</div>
-    <div class="goldline"></div>
+    <div>
+      <p class="eyebrow">白袍人生學院</p>
+      <h1>第三屆高峰年會</h1>
+      <p class="date"><time datetime="2027-06-27">2027 年 6 月 27 日（日）</time></p>
+      <p class="venue">台北・政大公企中心國際會議廳</p>
+      <p class="address">台北市大安區金華街 187 號</p>
+      <a class="btn" href="https://www.surveycake.com/s/mWdGq" target="_blank" rel="noopener">報名第三屆高峰年會 ↗</a>
+      <nav aria-label="第二屆高峰年會回顧">
+        <a href="#photos">第二屆現場照片 ↓</a>
+        <a href="#wall">第二屆學員心得 ↓</a>
+      </nav>
+    </div>
+    <img src="images/summit-2027.webp" width="960" height="480" fetchpriority="high" alt="白袍人生學院 2027 高峰年會海報，寫著「復盤過去 × 展望未來 × 多元斜槓人生」">
   </div>
 </header>
 
-<div class="stats"><div class="wrap">
+<section class="stats" id="recap" aria-labelledby="recap-title">
+  <h2 id="recap-title">第二屆高峰年會回顧</h2>
+  <p class="recap-date"><time datetime="2026-06-27">2026 年 6 月 27 日</time>・新竹竹北・復盤過去 × 展望未來</p>
+  <div class="wrap">
   <div class="stat"><div class="n">81<small> 份</small></div><div class="t">課後回饋</div><div class="d">77 位醫師與經營者填寫</div></div>
   <div class="stat"><div class="n">95.8<small>／100</small></div><div class="t">平均滿意度</div><div class="d">45 份直接給出 100 滿分</div></div>
   <div class="stat"><div class="n">36<small> 位</small></div><div class="t">公開發文分享</div><div class="d">FB ／ IG ／ Threads 具名見證</div></div>
   <div class="stat"><div class="n">92.6<small>%</small></div><div class="t">當場卡位 2027</div><div class="d">75 位留下 Email 指定優先通知</div></div>
-</div></div>
+  </div>
+</section>
 
 
-<section class="gallery">
+<section class="gallery" id="photos">
   <div class="wrap">
     <div class="shead">
       <div class="eyebrow">ON-SITE MOMENTS</div>
-      <h2>當天現場：滿場的白袍人</h2>
+      <h2>第二屆現場照片</h2>
       <p>13 位重量級講師 × 現場滿座的醫師、院長與經營者。<br>這不是一場課程，是屬於白袍人的年度盛會。</p>
       <div class="goldline"></div>
     </div>
@@ -270,7 +291,7 @@ footer .slogan{font-family:'Noto Serif TC',serif;color:var(--gold);font-size:15p
     <div class="mid">
       <div>
         <div class="t1">第三屆高峰年會，<b>已開放報名</b></div>
-        <div class="t2">2027 ／ 6 ／ 27（日）・台北 ｜ 去年，75 位學員在問卷裡當場卡位</div>
+        <div class="t2">2027 年 6 月 27 日（日）・台北政大公企中心國際會議廳</div>
       </div>
       <a class="btn" href="https://www.surveycake.com/s/mWdGq" target="_blank" rel="noopener">立即卡位 →</a>
     </div>
@@ -281,7 +302,7 @@ footer .slogan{font-family:'Noto Serif TC',serif;color:var(--gold);font-size:15p
   <div class="wrap">
     <div class="shead">
       <div class="eyebrow">REAL VOICES</div>
-      <h2>77 位醫師，親口說</h2>
+      <h2>第二屆學員心得</h2>
       <p>每一張卡片，都是「一句被記住的話」＋「一個回去就做的行動」。<br>其中 <b>36 位</b>更直接在 FB ／ IG ／ Threads 具名公開發文。</p>
       <div class="goldline"></div>
     </div>
@@ -387,7 +408,7 @@ footer .slogan{font-family:'Noto Serif TC',serif;color:var(--gold);font-size:15p
     </p>
     <div class="chips">
       <span class="chip">2027 ／ 6 ／ 27（日）</span>
-      <span class="chip">台北</span>
+      <span class="chip">台北・政大公企中心國際會議廳</span>
       <span class="chip">白袍人生學院 第三屆高峰年會</span>
     </div>
     <a class="btn" href="https://www.surveycake.com/s/mWdGq" target="_blank" rel="noopener">立即報名 2027 高峰年會 →</a>
@@ -401,8 +422,6 @@ footer .slogan{font-family:'Noto Serif TC',serif;color:var(--gold);font-size:15p
   <div>多元 ・ 斜槓 ・ 人生 ｜ 傳承與創新 ・ 整合與共享 ・ 篩選與教育</div>
   <div>© 2026 白袍人生學院 ｜ 第二屆高峰年會 課後問卷見證牆</div>
 </footer>
-
-<div class="float"><a class="btn" href="https://www.surveycake.com/s/mWdGq" target="_blank" rel="noopener">搶先報名 2027 高峰年會 →</a></div>
 
 <script>
 document.querySelectorAll('.fbtn').forEach(function(b){
